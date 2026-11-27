@@ -277,6 +277,10 @@ body {
 	transition: transform 0.3s ease;
 }
 
+.pub-thumb--contain img {
+	object-fit: contain;
+}
+
 .pub-item:hover .pub-thumb img {
 	transform: scale(1.03);
 }
@@ -425,32 +429,7 @@ body {
 	50% { opacity: 1; }
 }
 
-/* ======= Under Review placeholder thumb & abstract ======= */
-.pub-item--review {
-	background: #fafbfd;
-	border: 1px dashed #d6deea;
-}
-
-.pub-thumb--placeholder {
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	background: linear-gradient(135deg, #eef2f8 0%, #dde6f1 100%);
-	color: #6f88a8;
-	font-family: 'Inter', sans-serif;
-	font-size: 14px;
-	font-weight: 600;
-	letter-spacing: 1px;
-	text-align: center;
-	border-radius: 10px;
-	overflow: hidden;
-}
-
-.pub-thumb-text {
-	line-height: 1.25;
-	text-transform: uppercase;
-}
-
+/* ======= Publication abstract ======= */
 .pub-abstract {
 	font-family: 'Source Serif 4', 'Times New Roman', serif;
 	font-size: 13px;
